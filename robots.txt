@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://estilomix.com.br/sitemap.xml
+Sitemap: https://estilomix2.com.br/sitemap.xml
